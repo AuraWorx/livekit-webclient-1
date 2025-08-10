@@ -1,0 +1,18 @@
+# Python dependencies for LUMA Web Client backend tests
+# This file is used by GitHub Actions to install required packages
+
+# Core dependencies
+pytest>=8.0.0
+pytest-asyncio>=0.21.0
+
+# OpenAI and LiveKit dependencies (based on test errors)
+openai>=1.0.0
+livekit>=0.1.0
+
+# Additional dependencies that might be needed
+httpx>=0.24.0
+asyncio-mqtt>=0.16.0
+
+# Development dependencies
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0 
